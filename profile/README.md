@@ -47,8 +47,8 @@ We build secure, scalable, accessible and performance-driven digital solutions d
 
 ## Connect With Us
 
-- Website: https://zenteklimited.com
-- Email: info@zenteklimited.com
+- Website: https://zentechlimited.com
+- Email: info@zentechlimited.com
 - Location: Lagos, Nigeria
 
 ---
